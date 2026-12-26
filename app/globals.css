@@ -31,6 +31,13 @@ html {
   scroll-behavior: smooth;
 }
 
+@utility photo-overlay {
+  background:
+    url(/images/grain.png) 0 0 / 256px 256px repeat,
+    linear-gradient(rgb(15 14 12 / 0.18), rgb(15 14 12 / 0.18)),
+    linear-gradient(180deg, rgb(15 14 12 / 0) 40%, rgb(15 14 12 / 0.45) 100%);
+}
+
 body {
   background: var(--color-cream);
   color: var(--color-body);
