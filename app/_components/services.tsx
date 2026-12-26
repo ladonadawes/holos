@@ -78,7 +78,7 @@ export function Services() {
 
   return (
     <section id="how-i-help" className="scroll-mt-8 px-6 pb-24 md:px-12 lg:pb-40 xl:px-24">
-      <div className="mx-auto grid max-w-[1248px] gap-16 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:items-center xl:gap-24">
+      <div className="mx-auto grid max-w-[1248px] gap-16 lg:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] lg:items-center">
         <div className="flex flex-col gap-10">
           <h2 className="font-serif text-[40px] leading-[46px] text-heading md:text-[52px] md:leading-[58px]">
             How I can help
@@ -120,14 +120,14 @@ export function Services() {
             })}
           </ul>
         </div>
-        <div className="relative hidden aspect-[4/5] overflow-hidden rounded-[20px] lg:block">
+        <div className="relative hidden aspect-square overflow-hidden rounded-[20px] lg:block">
           {SERVICES.map((service, index) => (
             <div
               key={service.title}
               aria-hidden={index !== openIndex}
               className={`absolute inset-0 transition-opacity duration-500 ${index === openIndex ? "opacity-100" : "opacity-0"}`}
             >
-              <ServicePhoto service={service} sizes="(min-width: 1440px) 720px, 58vw" />
+              <ServicePhoto service={service} sizes="(min-width: 1440px) 720px, 60vw" />
             </div>
           ))}
         </div>
