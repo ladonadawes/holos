@@ -26,7 +26,7 @@ export default function DiscoveryPage() {
           <h1 className="font-serif text-[40px] leading-[46px] text-heading md:text-[52px] md:leading-[58px]">
             Book a first conversation
           </h1>
-          <p className="max-w-[560px] text-[17px] leading-[30px]">
+          <p className="text-[17px] leading-[30px]">
             The first conversation is a chance to see whether working together
             feels right. There’s no obligation to continue.
           </p>
