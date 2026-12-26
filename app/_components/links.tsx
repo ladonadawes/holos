@@ -1,5 +1,7 @@
+import Link from "next/link";
 import type { ReactNode } from "react";
-import { BookingButton } from "./booking";
+
+export const DISCOVERY_PATH = "/discovery";
 
 export const CONTACT_EMAIL = "holosgrief@gmail.com";
 
@@ -8,7 +10,9 @@ const primaryButtonStyles =
 
 export function BookFirstConversationButton() {
   return (
-    <BookingButton className={primaryButtonStyles}>Book a first conversation</BookingButton>
+    <Link href={DISCOVERY_PATH} className={primaryButtonStyles}>
+      Book a first conversation
+    </Link>
   );
 }
 

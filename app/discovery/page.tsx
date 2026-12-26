@@ -8,13 +8,13 @@ export const metadata: Metadata = {
   description: "Choose a time for a first conversation with Ladona Dawes.",
 };
 
-export default function BookPage() {
+export default function DiscoveryPage() {
   return (
     <div className="flex min-h-dvh flex-col">
       <header className="bg-ink px-6 py-6 md:px-12 xl:px-24">
         <div className="mx-auto max-w-[1248px]">
           <Link href="/" className="inline-flex items-center gap-3.5" aria-label="Holos home">
-            <HolosMark gradientId="holos-mark-book" className="h-[35px] w-12 shrink-0" />
+            <HolosMark gradientId="holos-mark-discovery" className="h-[35px] w-12 shrink-0" />
             <span className="font-serif text-[26px] leading-8 font-medium tracking-[0.28em] text-cream">
               HOLOS
             </span>

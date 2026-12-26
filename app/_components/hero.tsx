@@ -1,6 +1,6 @@
+import Link from "next/link";
 import { HolosMark } from "./holos-mark";
-import { BookingButton } from "./booking";
-import { BookFirstConversationButton, UnderlineLink } from "./links";
+import { BookFirstConversationButton, DISCOVERY_PATH, UnderlineLink } from "./links";
 
 const NAV_LINKS = [
   { label: "About", href: "#about" },
@@ -31,10 +31,13 @@ function SiteHeader() {
             </li>
           ))}
         </ul>
-        <BookingButton className="rounded-[10px] border border-bronze px-[22px] py-[11px] text-sm leading-[18px] text-cream transition-colors hover:bg-bronze hover:text-ink">
+        <Link
+          href={DISCOVERY_PATH}
+          className="rounded-[10px] border border-bronze px-[22px] py-[11px] text-sm leading-[18px] text-cream transition-colors hover:bg-bronze hover:text-ink"
+        >
           <span className="sm:hidden">Book</span>
           <span className="hidden sm:inline">Book a conversation</span>
-        </BookingButton>
+        </Link>
       </nav>
     </header>
   );

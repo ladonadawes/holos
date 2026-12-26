@@ -1,4 +1,4 @@
-import { BookFirstConversationButton, CONTACT_EMAIL, UnderlineLink } from "./links";
+import { BookFirstConversationButton, CONTACT_EMAIL, DISCOVERY_PATH, UnderlineLink } from "./links";
 
 export function Approach() {
   return (
@@ -64,7 +64,7 @@ const FOOTER_LINKS = [
   { label: "About", href: "#about" },
   { label: "Training", href: "#training" },
   { label: "Workshops", href: "#how-i-help" },
-  { label: "Book", href: "/book" },
+  { label: "Book", href: DISCOVERY_PATH },
 ];
 
 export function SiteFooter() {

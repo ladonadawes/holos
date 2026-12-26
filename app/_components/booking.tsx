@@ -1,7 +1,7 @@
 "use client";
 
 import Cal, { getCalApi } from "@calcom/embed-react";
-import { useEffect, type ReactNode } from "react";
+import { useEffect } from "react";
 
 const CAL_NAMESPACE = "30min";
 const CAL_LINK = "ladona-holosgrief/30min";
@@ -17,32 +17,6 @@ async function configureCal() {
       dark: { "cal-brand": "#B8835A" },
     },
   });
-}
-
-export function BookingPopupSetup() {
-  useEffect(() => {
-    configureCal();
-  }, []);
-  return null;
-}
-
-type BookingButtonProps = {
-  children: ReactNode;
-  className?: string;
-};
-
-export function BookingButton({ children, className }: BookingButtonProps) {
-  return (
-    <button
-      type="button"
-      data-cal-namespace={CAL_NAMESPACE}
-      data-cal-link={CAL_LINK}
-      data-cal-config={JSON.stringify(CAL_CONFIG)}
-      className={`cursor-pointer ${className ?? ""}`}
-    >
-      {children}
-    </button>
-  );
 }
 
 export function BookingCalendar() {
