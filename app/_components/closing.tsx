@@ -1,4 +1,4 @@
-import { BOOKING_URL, CONTACT_EMAIL, PrimaryButton, UnderlineLink } from "./links";
+import { BookFirstConversationButton, CONTACT_EMAIL, UnderlineLink } from "./links";
 
 export function Approach() {
   return (
@@ -37,7 +37,7 @@ export function ClosingInvitation() {
             days].
           </p>
           <div className="flex flex-wrap items-center gap-7 pt-2">
-            <PrimaryButton href={BOOKING_URL}>Book a first conversation</PrimaryButton>
+            <BookFirstConversationButton />
             <UnderlineLink href={`mailto:${CONTACT_EMAIL}`} className="text-cream">
               {CONTACT_EMAIL}
             </UnderlineLink>
@@ -64,6 +64,7 @@ const FOOTER_LINKS = [
   { label: "About", href: "#about" },
   { label: "Training", href: "#training" },
   { label: "Workshops", href: "#how-i-help" },
+  { label: "Book", href: "/book" },
 ];
 
 export function SiteFooter() {

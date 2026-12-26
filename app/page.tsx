@@ -1,3 +1,4 @@
+import { BookingPopupSetup } from "./_components/booking";
 import { Approach, ClosingInvitation, SiteFooter } from "./_components/closing";
 import { Credentials } from "./_components/credentials";
 import { Hero } from "./_components/hero";
@@ -26,6 +27,7 @@ export default function Home() {
         <ClosingInvitation />
       </main>
       <SiteFooter />
+      <BookingPopupSetup />
     </>
   );
 }

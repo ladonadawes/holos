@@ -1,5 +1,6 @@
 import { HolosMark } from "./holos-mark";
-import { BOOKING_URL, PrimaryButton, UnderlineLink } from "./links";
+import { BookingButton } from "./booking";
+import { BookFirstConversationButton, UnderlineLink } from "./links";
 
 const NAV_LINKS = [
   { label: "About", href: "#about" },
@@ -30,13 +31,10 @@ function SiteHeader() {
             </li>
           ))}
         </ul>
-        <a
-          href={BOOKING_URL}
-          className="rounded-[10px] border border-bronze px-[22px] py-[11px] text-sm leading-[18px] text-cream transition-colors hover:bg-bronze hover:text-ink"
-        >
+        <BookingButton className="rounded-[10px] border border-bronze px-[22px] py-[11px] text-sm leading-[18px] text-cream transition-colors hover:bg-bronze hover:text-ink">
           <span className="sm:hidden">Book</span>
           <span className="hidden sm:inline">Book a conversation</span>
-        </a>
+        </BookingButton>
       </nav>
     </header>
   );
@@ -57,7 +55,7 @@ export function Hero() {
             finding their way through theirs.
           </p>
           <div className="flex flex-wrap items-center gap-7 pt-2">
-            <PrimaryButton href={BOOKING_URL}>Book a first conversation</PrimaryButton>
+            <BookFirstConversationButton />
             <UnderlineLink href="#training" className="text-cream">
               My training
             </UnderlineLink>
