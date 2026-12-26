@@ -38,10 +38,11 @@ export function Credentials() {
           <h2 className="font-serif text-[40px] leading-[46px] text-heading md:text-[52px] md:leading-[58px]">
             Training and credentials
           </h2>
-          <p className="max-w-[640px] text-[17px] leading-[30px]">
+          <p className="text-[17px] leading-[30px]">
             My training spans grief education, coaching, end-of-life care and
-            counselling psychology. Each credential can be confirmed with the
-            organization that issued it.
+            counselling psychology. <br className="hidden lg:block" />
+            Each credential can be confirmed with the organization that issued
+            it.
           </p>
         </div>
         <div className="border-t border-bronze">
