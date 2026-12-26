@@ -33,12 +33,12 @@ export function Credentials() {
       id="training"
       className="scroll-mt-8 bg-sand px-6 py-24 md:px-12 lg:py-[140px] xl:px-24"
     >
-      <div className="mx-auto flex max-w-[1248px] flex-col gap-12 lg:gap-[72px]">
-        <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+      <div className="mx-auto flex max-w-[1248px] flex-col gap-12 lg:gap-14">
+        <div className="flex flex-col gap-5">
           <h2 className="font-serif text-[40px] leading-[46px] text-heading md:text-[52px] md:leading-[58px]">
             Training and credentials
           </h2>
-          <p className="max-w-[460px] text-[15px] leading-7 text-muted-warm lg:shrink-0">
+          <p className="max-w-[640px] text-[17px] leading-[30px]">
             My training spans grief education, coaching, end-of-life care and
             counselling psychology. Each credential can be confirmed with the
             organization that issued it.
