@@ -27,11 +27,11 @@ export function ClosingInvitation() {
       className="scroll-mt-8 bg-ink px-6 pt-24 pb-20 md:px-12 lg:pt-[150px] lg:pb-[120px] xl:px-24"
     >
       <div className="mx-auto max-w-[1248px]">
-        <div className="flex max-w-[640px] flex-col gap-8">
+        <div className="flex flex-col gap-8">
           <h2 className="font-serif text-[48px] leading-[54px] font-light tracking-[-0.015em] text-cream md:text-[64px] md:leading-[70px]">
             You don’t have to do this alone.
           </h2>
-          <p className="max-w-[540px] text-[17px] leading-[30px] text-on-dark">
+          <p className="text-[17px] leading-[30px] text-on-dark">
             If you’d like to talk, you can book a time or email me directly. I
             read every message myself and usually reply within [two working
             days].
