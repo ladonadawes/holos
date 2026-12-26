@@ -1,9 +1,3 @@
-import Image, { type StaticImageData } from "next/image";
-import companionshipImage from "../../public/images/services/companionship.jpg";
-import coachingImage from "../../public/images/services/grief-coaching.jpg";
-import educationImage from "../../public/images/services/grief-education.jpg";
-import workshopsImage from "../../public/images/services/workshops.jpg";
-
 export function Intro() {
   return (
     <section className="px-6 pt-24 pb-24 md:px-12 lg:pt-[150px] lg:pb-[140px]">
@@ -63,82 +57,6 @@ export function Founder() {
             </span>
           </div>
         </div>
-      </div>
-    </section>
-  );
-}
-
-type Service = {
-  title: string;
-  image: StaticImageData;
-  imageAlt: string;
-  description: string;
-};
-
-const SERVICES: Service[] = [
-  {
-    title: "Grief coaching",
-    image: coachingImage,
-    imageAlt: "Two cups of tea on a wooden table by a sunlit window",
-    description:
-      "One-to-one sessions where we look at what you are carrying, including the expectations you or others have put on your grief, and what might help you live alongside it.",
-  },
-  {
-    title: "Grief education",
-    image: educationImage,
-    imageAlt: "An open book beside a stack of books on a linen-covered table",
-    description:
-      "Clear explanations of how grief works and why it can affect sleep, memory, relationships and your sense of who you are. Understanding this often makes people feel less alone.",
-  },
-  {
-    title: "Companionship",
-    image: companionshipImage,
-    imageAlt: "Two people sitting together on a park bench among autumn trees",
-    description:
-      "Sometimes you don’t need advice. You need someone to sit with you and listen while you talk about the person you lost. I can do that.",
-  },
-  {
-    title: "Workshops and community",
-    image: workshopsImage,
-    imageAlt: "A bright room with chairs gathered in a circle among plants",
-    description:
-      "Small group sessions to learn about grief and meet others who understand. Upcoming dates are listed on the Workshops page.",
-  },
-];
-
-export function Services() {
-  return (
-    <section id="how-i-help" className="scroll-mt-8 px-6 pb-24 md:px-12 lg:pb-40 xl:px-24">
-      <div className="mx-auto flex max-w-[1248px] flex-col gap-10">
-        <h2 className="font-serif text-[40px] leading-[46px] text-heading md:text-[52px] md:leading-[58px]">
-          How I can help
-        </h2>
-        <ul className="border-t border-rule">
-          {SERVICES.map((service) => (
-            <li
-              key={service.title}
-              className="grid gap-x-12 gap-y-3 border-b border-rule py-8 md:grid-cols-[minmax(0,1fr)_260px] lg:grid-cols-[380px_minmax(0,440px)_300px] lg:justify-between"
-            >
-              <h3 className="font-serif text-[30px] leading-9 font-medium text-heading md:col-start-1 md:row-start-1 md:self-end lg:self-center">
-                {service.title}
-              </h3>
-              <p className="text-base leading-7 md:col-start-1 md:row-start-2 md:self-start lg:col-start-2 lg:row-start-1 lg:self-center">
-                {service.description}
-              </p>
-              <div className="relative mt-3 aspect-[4/3] overflow-hidden rounded-[14px] md:col-start-2 md:row-span-2 md:row-start-1 md:mt-0 lg:col-start-3 lg:row-span-1">
-                <Image
-                  src={service.image}
-                  alt={service.imageAlt}
-                  fill
-                  placeholder="blur"
-                  sizes="(min-width: 1024px) 300px, (min-width: 768px) 260px, 100vw"
-                  className="object-cover"
-                />
-                <div aria-hidden="true" className="photo-overlay absolute inset-0" />
-              </div>
-            </li>
-          ))}
-        </ul>
       </div>
     </section>
   );

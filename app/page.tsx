@@ -1,11 +1,11 @@
 import { Approach, ClosingInvitation, SiteFooter } from "./_components/closing";
 import { Credentials } from "./_components/credentials";
 import { Hero } from "./_components/hero";
+import { Services } from "./_components/services";
 import {
   Founder,
   Intro,
   Philosophy,
-  Services,
   UnderstandingGrief,
   WhoISupport,
 } from "./_components/story";
