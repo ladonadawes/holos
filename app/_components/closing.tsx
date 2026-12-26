@@ -26,8 +26,8 @@ export function ClosingInvitation() {
       id="contact"
       className="scroll-mt-8 bg-ink px-6 pt-24 pb-20 md:px-12 lg:pt-[150px] lg:pb-[120px] xl:px-24"
     >
-      <div className="mx-auto flex max-w-[1248px] flex-col gap-16 lg:flex-row lg:items-start lg:gap-20 xl:gap-[120px]">
-        <div className="flex flex-col gap-8 lg:w-[560px] lg:shrink-0 xl:w-[640px]">
+      <div className="mx-auto max-w-[1248px]">
+        <div className="flex max-w-[640px] flex-col gap-8">
           <h2 className="font-serif text-[48px] leading-[54px] font-light tracking-[-0.015em] text-cream md:text-[64px] md:leading-[70px]">
             You don’t have to do this alone.
           </h2>
@@ -42,18 +42,6 @@ export function ClosingInvitation() {
               {CONTACT_EMAIL}
             </UnderlineLink>
           </div>
-        </div>
-        <div className="flex w-full flex-col lg:pt-4">
-          <h3 className="pb-5 font-serif text-[28px] leading-[34px] font-medium text-cream">
-            The practical side
-          </h3>
-          <p className="border-t border-rule-dark py-4 text-[15px] leading-7 text-on-dark">
-            Sessions are 60 minutes, by video or in person in the GTA.
-          </p>
-          <p className="border-y border-rule-dark py-4 text-[15px] leading-7 text-on-dark">
-            The first conversation is a chance to see whether working together
-            feels right. There’s no obligation to continue.
-          </p>
         </div>
       </div>
     </section>
