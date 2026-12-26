@@ -12,12 +12,12 @@ const NAV_LINKS = [
 function SiteHeader() {
   return (
     <header className="flex items-center justify-between gap-6">
-      <a href="#" className="flex items-center gap-3.5" aria-label="Holos home">
+      <Link href="/" className="flex items-center gap-3.5" aria-label="Holos home">
         <HolosMark gradientId="holos-mark-nav" className="h-[35px] w-12 shrink-0" />
         <span className="font-serif text-[26px] leading-8 font-medium tracking-[0.28em] text-cream">
           HOLOS
         </span>
-      </a>
+      </Link>
       <nav className="flex items-center gap-10">
         <ul className="hidden items-center gap-10 lg:flex">
           {NAV_LINKS.map((link) => (
@@ -48,7 +48,11 @@ export function Hero() {
     <section className="overflow-clip bg-ink px-6 pt-9 pb-24 md:px-12 lg:pb-[140px] xl:px-24">
       <div className="relative mx-auto max-w-[1248px]">
         <SiteHeader />
-        <div className="relative z-10 flex max-w-[680px] flex-col gap-8 pt-20 lg:pt-[130px]">
+        <div
+          id="main"
+          tabIndex={-1}
+          className="relative z-10 flex max-w-[680px] scroll-mt-8 flex-col gap-8 pt-20 outline-none lg:pt-[130px]"
+        >
           <h1 className="max-w-[640px] font-serif text-[52px] leading-[56px] font-light tracking-[-0.015em] text-cream md:text-[76px] md:leading-[80px]">
             You can grieve while living fully.
           </h1>

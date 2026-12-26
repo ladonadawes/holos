@@ -2,10 +2,27 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { BookingCalendar } from "../_components/booking";
 import { HolosMark } from "../_components/holos-mark";
+import { SiteFooter } from "../_components/site-footer";
+import { SITE_NAME } from "../_lib/site";
+
+const title = `Book a first conversation | ${SITE_NAME}`;
+const description = "Choose a time for a first conversation with Ladona Dawes.";
+const shareImage = { url: "/opengraph-image.png", width: 1200, height: 630, alt: SITE_NAME };
 
 export const metadata: Metadata = {
-  title: "Book a first conversation | Holos Grief Coaching and Education",
-  description: "Choose a time for a first conversation with Ladona Dawes.",
+  title,
+  description,
+  alternates: { canonical: "/discovery" },
+  openGraph: {
+    type: "website",
+    locale: "en_CA",
+    url: "/discovery",
+    siteName: SITE_NAME,
+    title,
+    description,
+    images: [shareImage],
+  },
+  twitter: { card: "summary_large_image", title, description, images: [shareImage] },
 };
 
 export default function DiscoveryPage() {
@@ -21,7 +38,7 @@ export default function DiscoveryPage() {
           </Link>
         </div>
       </header>
-      <main className="flex flex-1 flex-col gap-10 px-6 pt-16 pb-16 md:px-12 xl:px-24">
+      <main id="main" className="flex flex-1 flex-col gap-10 px-6 pt-16 pb-16 md:px-12 xl:px-24">
         <div className="mx-auto flex w-full max-w-[1248px] flex-col gap-4">
           <h1 className="font-serif text-[40px] leading-[46px] text-heading md:text-[52px] md:leading-[58px]">
             Book a first conversation
@@ -35,6 +52,7 @@ export default function DiscoveryPage() {
           <BookingCalendar />
         </div>
       </main>
+      <SiteFooter className="pt-14" />
     </div>
   );
 }

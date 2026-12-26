@@ -1,7 +1,9 @@
-import { Approach, ClosingInvitation, SiteFooter } from "./_components/closing";
+import { Approach, ClosingInvitation } from "./_components/closing";
 import { Credentials } from "./_components/credentials";
 import { Hero } from "./_components/hero";
 import { Services } from "./_components/services";
+import { SiteFooter } from "./_components/site-footer";
+import { StructuredData } from "./_components/structured-data";
 import {
   Founder,
   Intro,
@@ -26,6 +28,7 @@ export default function Home() {
         <ClosingInvitation />
       </main>
       <SiteFooter />
+      <StructuredData />
     </>
   );
 }
