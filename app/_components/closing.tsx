@@ -10,7 +10,19 @@ export function Approach() {
           </h2>
           <p className="max-w-[640px] text-[17px] leading-[30px]">
             I’m not here to fix you. I listen. I ask questions and we go at a
-            pace that feels right to you.
+            pace that feels right for you.
+          </p>
+          <p className="max-w-[640px] text-[17px] leading-[30px]">
+            There is no right or wrong way to grieve, and there is no timeline
+            you need to follow. This is a space where you can come as you are,
+            speak openly, sit in silence, ask questions, or simply be heard.
+            Together we will explore what matters to you, gently uncover
+            possibilities, and when you’re ready, begin to develop a vision for
+            what moving forward might look like.
+          </p>
+          <p className="max-w-[640px] text-[17px] leading-[30px]">
+            My role isn’t to tell you how to find your way. It’s to walk
+            alongside you as you discover your own.
           </p>
         </div>
       </div>
