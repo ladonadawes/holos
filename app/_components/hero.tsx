@@ -51,28 +51,59 @@ export function Hero() {
         <div
           id="main"
           tabIndex={-1}
-          className="relative z-10 flex max-w-[680px] scroll-mt-8 flex-col gap-8 pt-20 outline-none lg:pt-[130px]"
+          className="relative z-10 flex max-w-[760px] scroll-mt-8 flex-col gap-8 pt-20 outline-none lg:pt-[130px]"
         >
           <h1 className="max-w-[640px] font-serif text-[52px] leading-[56px] font-light tracking-[-0.015em] text-cream md:text-[76px] md:leading-[80px]">
             You can grieve while living fully.
           </h1>
-          <p className="max-w-[540px] text-[17px] leading-[30px] text-on-dark md:text-lg md:leading-[31px]">
-            I’m Ladona Dawes, a certified grief coach and educator. I’ve lived
-            with loss for much of my life, and I now work with people who are
-            finding their way through theirs.
-          </p>
+          <div className="flex max-w-[720px] flex-col gap-5 text-[17px] leading-[30px] text-on-dark md:text-lg md:leading-[31px]">
+            <p>
+              One of the most profound teachings I encountered while navigating
+              my own grief and studying grief was an idea shared by Nancy Levin:
+              We are always whole, like the moon. At the time, I didn’t feel
+              whole. I felt shattered by loss, as though pieces of me had been
+              taken away. The idea that I was still whole even in the midst of
+              my grief was difficult to comprehend. And yet, something about
+              those words stayed with me. They gave me hope. They offered me a
+              light to walk towards, a different way of seeing myself and what
+              it might mean to live with loss.
+            </p>
+            <p>
+              I began to understand that perhaps grief doesn’t take away our
+              wholeness. Perhaps we can experience profound loss, carry the
+              love and the longing that come with it, and still find our way
+              towards a life that feels meaningful and full. It was from this
+              realization that Holos was conceived. Holos represents wholeness.
+              It is rooted in the belief that we are always whole, even when
+              grief leaves us feeling anything but. We don’t have to leave our
+              grief behind to rediscover ourselves. And we don’t have to put our
+              lives on hold because someone or something we love is no longer
+              here.
+            </p>
+            <p>
+              I believe we can grieve and live. We can honor what we’ve lost
+              while making room for what is still possible. And we can find our
+              way forward not by forgetting, but by learning to carry our grief
+              differently.
+            </p>
+            <p>
+              I’m Ladona Dawes, a certified grief coach and educator. Having
+              lived with loss for most of my life, I understand how isolating
+              grief can feel. My work is grounded in compassion, connection,
+              and the belief that we don’t have to navigate it alone. Through
+              conversation, reflection, and purposeful action, I walk alongside
+              people as they discover their own vision for moving forward,
+              reconnect with what matters to them, and begin to rediscover
+              their wholeness. We do not have to heal in silence. We can grieve
+              while living fully.
+            </p>
+          </div>
           <div className="flex flex-wrap items-center gap-7 pt-2">
             <BookFirstConversationButton />
             <UnderlineLink href="#training" className="text-cream">
               My training
             </UnderlineLink>
           </div>
-          <p className="max-w-[520px] border-t border-rule-hero pt-6 text-sm leading-6 text-on-dark-muted">
-            Certified Grief Coach and Grief Educator through Grief.com, trained
-            by David Kessler and Nancy Levin. I also hold separate end-of-life
-            doula certifications through Douglas College and Home Hospice
-            Association.
-          </p>
         </div>
         <HolosMark
           gradientId="holos-mark-hero"
