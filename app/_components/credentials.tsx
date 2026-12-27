@@ -17,7 +17,6 @@ const CREDENTIAL_GROUPS = [
   {
     title: "University study",
     entries: [
-      { name: "Counselling Psychology", issuer: "University of British Columbia" },
       { name: "BA, Economics and Communications", issuer: "Simon Fraser University" },
     ],
   },
@@ -26,6 +25,7 @@ const CREDENTIAL_GROUPS = [
     entries: [
       { name: "Grief group moderator and support", issuer: "David Kessler, Grief.com" },
       { name: "Hospice volunteer", issuer: "Ian Anderson House" },
+      { name: "Neurolinguistic Programming Practitioner", issuer: "" },
       { name: "Reiki Levels 1 and 2", issuer: "Practitioner training" },
     ],
   },
@@ -43,8 +43,8 @@ export function Credentials() {
             Training and credentials
           </h2>
           <p className="text-[17px] leading-[30px]">
-            My training spans grief education, coaching, end-of-life care and
-            counselling psychology. <br className="hidden lg:block" />
+            My training spans grief education, coaching and end-of-life care.
+            <br className="hidden lg:block" />
             Each credential can be confirmed with the organization that issued
             it.
           </p>
@@ -67,9 +67,11 @@ export function Credentials() {
                     <dt className="text-base leading-7 font-medium text-heading">
                       {entry.name}
                     </dt>
-                    <dd className="text-[15px] leading-[18px] text-muted-warm md:w-[300px] md:shrink-0 lg:w-[380px]">
-                      {entry.issuer}
-                    </dd>
+                    {entry.issuer && (
+                      <dd className="text-[15px] leading-[18px] text-muted-warm md:w-[300px] md:shrink-0 lg:w-[380px]">
+                        {entry.issuer}
+                      </dd>
+                    )}
                   </div>
                 ))}
               </dl>
