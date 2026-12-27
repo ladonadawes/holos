@@ -12,10 +12,15 @@ const NAV_LINKS = [
 function SiteHeader() {
   return (
     <header className="flex items-center justify-between gap-6">
-      <Link href="/" className="flex items-center gap-3.5" aria-label="Holos home">
-        <HolosMark gradientId="holos-mark-nav" className="h-[35px] w-12 shrink-0" />
-        <span className="font-serif text-[26px] leading-8 font-medium tracking-[0.28em] text-cream">
-          HOLOS
+      <Link href="/" className="flex flex-col items-center gap-0.5" aria-label="Holos home">
+        <span className="flex items-center gap-3.5">
+          <HolosMark gradientId="holos-mark-nav" className="h-[42px] w-[58px] shrink-0" />
+          <span className="font-serif text-[30px] leading-9 font-medium tracking-[0.28em] text-cream">
+            HOLOS
+          </span>
+        </span>
+        <span className="text-xs leading-4 tracking-[0.08em] text-cream">
+          Grief coaching and education
         </span>
       </Link>
       <nav className="flex items-center gap-10">
