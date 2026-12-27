@@ -8,15 +8,23 @@ export function Intro() {
         </h2>
         <div className="flex flex-col gap-6 text-[17px] leading-[30px]">
           <p>
-            Loss can change how you see yourself, the people around you and the
-            world. Many people tell me they feel fragmented, or alone in it even
-            when others are close by. That pain is real, and I won’t pretend I
-            can take it away.
+            Grief is not something to overcome, fix, or hide. It is an
+            experience that deserves to be acknowledged, witnessed, and
+            accompanied. Loss can change how we see ourselves, our
+            relationships, and the world around us. It can leave us feeling
+            fragmented, lost, and alone. The pain is real, and it cannot always
+            be taken away.
           </p>
           <p>
-            What I can offer is time, attention and an understanding of how
-            grief works. With that, many people find they can carry their loss
-            and still live a life that feels like their own.
+            But we can learn to understand our grief, recognize some of the
+            additional suffering we carry, and discover ways to live
+            meaningfully alongside our losses.
+          </p>
+          <p>
+            At Holos, I believe you do not have to leave your grief behind to
+            move forward. You can honor what you have lost while remaining
+            connected to what matters and continuing to experience love,
+            connection, joy, and purpose.
           </p>
         </div>
       </div>
