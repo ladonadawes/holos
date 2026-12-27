@@ -117,9 +117,9 @@ export function UnderstandingGrief() {
 
 const SUPPORT_AREAS = [
   "Bereavement and the death of someone you love",
-  "Anticipatory grief and the uncertainty of a coming loss",
+  "Anticipatory grief and the uncertainty of impending loss",
   "Estrangement and relationship loss",
-  "Life transitions, changing identities and lost roles",
+  "Life transitions, changing identities and the loss of familiar roles",
   "Legacy, meaning-making and reflection",
   "Death literacy and end-of-life education",
 ];
@@ -133,20 +133,30 @@ export function WhoISupport() {
             Who I support
           </h3>
           <p className="max-w-[460px] text-base leading-7 text-muted">
-            Grief takes many forms, and not every loss is recognized by the
-            people around us.
+            Grief takes many forms, and not every loss is recognized or
+            understood by the people around us.
+          </p>
+          <p className="max-w-[460px] text-base leading-7 text-muted">
+            Holos offers education, coaching, and companionship for people
+            navigating experiences such as:
           </p>
         </div>
-        <ul className="w-full border-t border-rule">
-          {SUPPORT_AREAS.map((area) => (
-            <li
-              key={area}
-              className="border-b border-rule py-[18px] text-[17px] leading-[30px] text-heading"
-            >
-              {area}
-            </li>
-          ))}
-        </ul>
+        <div className="w-full">
+          <ul className="w-full border-t border-rule">
+            {SUPPORT_AREAS.map((area) => (
+              <li
+                key={area}
+                className="border-b border-rule py-[18px] text-[17px] leading-[30px] text-heading"
+              >
+                {area}
+              </li>
+            ))}
+          </ul>
+          <p className="mt-6 max-w-[560px] text-base leading-7 text-muted">
+            I also create opportunities for learning and connection through
+            workshops and community programming.
+          </p>
+        </div>
       </div>
     </section>
   );
