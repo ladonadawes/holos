@@ -6,7 +6,11 @@ const CREDENTIAL_GROUPS = [
       { name: "Certified Grief Coach", issuer: "David Kessler and Nancy Levin, Grief.com" },
       {
         name: "End-of-life Doula Certification",
-        issuer: "Douglas College with Home Hospice Association",
+        issuer: "Douglas College",
+      },
+      {
+        name: "End-of-life Doula Certification",
+        issuer: "Home Hospice Association",
       },
     ],
   },

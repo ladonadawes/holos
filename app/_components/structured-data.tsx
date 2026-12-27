@@ -4,7 +4,8 @@ import { CONTACT_EMAIL } from "./links";
 const credentials = [
   "Certified Grief Educator, David Kessler, Grief.com",
   "Certified Grief Coach, David Kessler and Nancy Levin, Grief.com",
-  "End-of-life Doula Certification, Douglas College with Home Hospice Association",
+  "End-of-life Doula Certification, Douglas College",
+  "End-of-life Doula Certification, Home Hospice Association",
 ];
 
 const structuredData = {

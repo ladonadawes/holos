@@ -69,8 +69,9 @@ export function Hero() {
           </div>
           <p className="max-w-[520px] border-t border-rule-hero pt-6 text-sm leading-6 text-on-dark-muted">
             Certified Grief Coach and Grief Educator through Grief.com, trained
-            by David Kessler and Nancy Levin. End-of-life doula, certified
-            through Douglas College.
+            by David Kessler and Nancy Levin. I also hold separate end-of-life
+            doula certifications through Douglas College and Home Hospice
+            Association.
           </p>
         </div>
         <HolosMark
