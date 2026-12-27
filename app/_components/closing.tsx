@@ -9,10 +9,8 @@ export function Approach() {
             You won’t be rushed or told how you <em>should</em> grieve.
           </h2>
           <p className="max-w-[640px] text-[17px] leading-[30px]">
-            I’m not here to fix you or hand you a plan. I listen, I ask
-            questions, and we go at a pace that feels right to you. You don’t
-            need to feel a certain way or reach a certain point before you get
-            in touch.
+            I’m not here to fix you. I listen. I ask questions and we go at a
+            pace that feels right to you.
           </p>
         </div>
       </div>
