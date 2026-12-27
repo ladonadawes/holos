@@ -52,7 +52,7 @@ html {
 }
 
 body {
-  background: #68172b;
+  background: var(--color-bronze);
   color: var(--color-body);
   font-family: var(--font-sans);
   font-synthesis: none;
