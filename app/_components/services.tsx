@@ -5,7 +5,7 @@ import { useId, useState } from "react";
 import companionshipImage from "../../public/images/services/companionship.jpg";
 import coachingImage from "../../public/images/services/grief-coaching.jpg";
 import educationImage from "../../public/images/services/grief-education.jpg";
-import workshopsImage from "../../public/images/services/workshops.jpg";
+import workshopsImage from "../../public/images/services/workshops-group-programs.jpg";
 
 type Service = {
   title: string;
@@ -39,7 +39,7 @@ const SERVICES: Service[] = [
   {
     title: "Workshops and group programs",
     image: workshopsImage,
-    imageAlt: "A bright room with chairs gathered in a circle among plants",
+    imageAlt: "Ivory mid-century chairs circle a marble table in a sunlit room with framed prints",
     description:
       "Opportunities to connect with others, share experiences, explore grief and legacy, and discover that we do not have to navigate loss alone.",
   },

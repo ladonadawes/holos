@@ -35,7 +35,7 @@ export function Credentials() {
   return (
     <section
       id="training"
-      className="scroll-mt-8 bg-sand px-6 py-24 md:px-12 lg:py-[140px] xl:px-24"
+      className="scroll-mt-8 training-patina px-6 py-24 md:px-12 lg:py-[140px] xl:px-24"
     >
       <div className="mx-auto flex max-w-[1248px] flex-col gap-12 lg:gap-14">
         <div className="flex flex-col gap-5">

@@ -23,9 +23,9 @@ export function HolosMark({ gradientId, className }: HolosMarkProps) {
           y2="683"
           gradientUnits="userSpaceOnUse"
         >
-          <stop offset="0" stopColor="#D49A5E" />
-          <stop offset="0.55" stopColor="#BA7639" />
-          <stop offset="1" stopColor="#9C6128" />
+          <stop offset="0" stopColor="#B49C7B" />
+          <stop offset="0.55" stopColor="#947A58" />
+          <stop offset="1" stopColor="#72583C" />
         </linearGradient>
       </defs>
       <path fillRule="evenodd" d={HOLOS_MARK_PATH} fill={`url(#${gradientId})`} />
