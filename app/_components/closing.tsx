@@ -5,25 +5,39 @@ export function Approach() {
     <section className="px-6 py-24 md:px-12 lg:py-[130px] xl:px-24">
       <div className="mx-auto max-w-[1248px] xl:pl-60">
         <div className="flex max-w-[760px] flex-col gap-7">
-          <h2 className="font-serif text-[40px] leading-[48px] tracking-[-0.01em] text-heading md:text-[52px] md:leading-[60px]">
-            You won’t be rushed or told how you <em>should</em> grieve.
+          <h2 className="font-serif text-[44px] leading-[50px] font-semibold tracking-[-0.01em] text-heading md:text-[56px] md:leading-[62px]">
+            My approach
           </h2>
-          <p className="max-w-[640px] text-[17px] leading-[30px]">
-            I’m not here to fix you. I listen. I ask questions and we go at a
-            pace that feels right for you.
+          <p className="max-w-[640px] text-[18px] leading-7 font-semibold text-heading">
+            Witnessing rather than fixing, listening rather than prescribing,
+            accompanying rather than directing.
           </p>
           <p className="max-w-[640px] text-[17px] leading-[30px]">
-            There is no right or wrong way to grieve, and there is no timeline
-            you need to follow. This is a space where you can come as you are,
-            speak openly, sit in silence, ask questions, or simply be heard.
-            Together we will explore what matters to you, gently uncover
-            possibilities, and when you’re ready, begin to develop a vision for
-            what moving forward might look like.
+            I believe grief deserves space. A space for honest conversations,
+            meaningful reflection, and the freedom to express what you’re
+            experiencing without judgment or expectation.
           </p>
-          <p className="max-w-[640px] text-[17px] leading-[30px]">
-            My role isn’t to tell you how to find your way. It’s to walk
-            alongside you as you discover your own.
-          </p>
+          <h3 className="max-w-[640px] font-serif text-[34px] leading-[42px] font-medium text-heading italic md:text-[40px] md:leading-[48px]">
+            You won’t be rushed or told how you should grieve.
+          </h3>
+          <div className="flex max-w-[640px] flex-col gap-5 text-[17px] leading-[30px]">
+            <p>
+              There is no right or wrong way to grieve and no timeline you need
+              to follow. You can come as you are, speak openly, sit in silence,
+              ask questions, or simply be heard. Every person’s experience of
+              grief is different. Your journey is uniquely your own. I meet you
+              where you are with compassion, curiosity, and respect. Together
+              we will explore what
+              matters to you, gently uncover possibilities. And when you’re
+              ready, begin to develop a vision for what moving forward might
+              look like.
+            </p>
+            <p>
+              My role isn’t to tell you how to find your way. It’s to walk
+              alongside you as you discover your own.
+            </p>
+            <p className="font-semibold text-white">We do not heal in silence.</p>
+          </div>
         </div>
       </div>
     </section>
