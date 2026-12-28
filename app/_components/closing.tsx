@@ -77,7 +77,7 @@ export function ClosingInvitation() {
             </p>
             <p>
               You can book a first conversation or email me directly. I
-              personally read every message and usually respond within two
+              personally read every message and respond within two
               working days. <strong>You are welcome here.</strong>
             </p>
           </div>
