@@ -70,13 +70,13 @@ export function ClosingInvitation() {
               invite you to reach out.
             </p>
             <p>
-              We can begin with a conversation, get to know one another, and
+              We can take some time to understand what you’re carrying and
               explore what support might look like for you. There’s no pressure
               and no expectation, just a place to start. I’d love to hear from
               you.
             </p>
             <p>
-              You can book a first conversation or email me directly. I
+              Let’s begin with a conversation. Or you can email me directly. I
               personally read every message and respond within two
               working days. <strong>You are welcome here.</strong>
             </p>
