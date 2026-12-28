@@ -24,7 +24,6 @@ const structuredData = {
   founder: {
     "@type": "Person",
     name: "Ladona Dawes",
-    jobTitle: "Certified Grief Coach and Grief Educator, End-of-life Doula",
     hasCredential: credentials.map((name) => ({
       "@type": "EducationalOccupationalCredential",
       name,
