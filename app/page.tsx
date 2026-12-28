@@ -6,8 +6,6 @@ import { SiteFooter } from "./_components/site-footer";
 import { StructuredData } from "./_components/structured-data";
 import {
   Intro,
-  Philosophy,
-  UnderstandingGrief,
   WhoISupport,
 } from "./_components/story";
 
@@ -17,10 +15,8 @@ export default function Home() {
       <Hero />
       <main>
         <Intro />
-        <Services />
-        <Philosophy />
         <Approach />
-        <UnderstandingGrief />
+        <Services />
         <WhoISupport />
         <Credentials />
         <ClosingInvitation />

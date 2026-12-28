@@ -20,28 +20,28 @@ const SERVICES: Service[] = [
     image: coachingImage,
     imageAlt: "Two cups of tea on a wooden table by a sunlit window",
     description:
-      "One-to-one sessions where we look at what you are carrying, including the expectations you or others have put on your grief, and what might help you live alongside it.",
+      "One-to-one sessions where we explore what you are carrying, including the expectations you or others may have placed on your grief, and what might help you live meaningfully alongside it.",
   },
   {
     title: "Grief education",
     image: educationImage,
     imageAlt: "An open book beside a stack of books on a linen-covered table",
     description:
-      "Clear explanations of how grief works and why it can affect sleep, memory, relationships and your sense of who you are. Understanding this often makes people feel less alone.",
+      "Understanding grief, its many forms, and the ways loss can affect our lives. Creating opportunities to learn, reflect, and recognize some of the experiences that may be shaping your grief.",
   },
   {
-    title: "Companionship",
+    title: "End-of-life doula support",
     image: companionshipImage,
     imageAlt: "Two people sitting together on a park bench among autumn trees",
     description:
-      "Sometimes you don’t need advice. You need someone to sit with you and listen while you talk about the person you lost. I can do that.",
+      "Compassionate, non-medical support for individuals and families navigating the end of life, including presence, preparation, education, and support for loved ones.",
   },
   {
-    title: "Workshops and community",
+    title: "Workshops and group programs",
     image: workshopsImage,
     imageAlt: "A bright room with chairs gathered in a circle among plants",
     description:
-      "Small group sessions to learn about grief and meet others who understand. Upcoming dates are listed on the Workshops page.",
+      "Opportunities to connect with others, share experiences, explore grief and legacy, and discover that we do not have to navigate loss alone.",
   },
 ];
 
@@ -81,7 +81,7 @@ export function Services() {
       <div className="mx-auto grid max-w-[1248px] gap-16 lg:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] lg:items-center">
         <div className="flex flex-col gap-10">
           <h2 className="font-serif text-[36px] leading-[44px] font-semibold text-heading md:text-[44px] md:leading-[52px]">
-            How I can help
+            How I Accompany You
           </h2>
           <ul>
             {SERVICES.map((service, index) => {

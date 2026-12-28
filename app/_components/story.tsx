@@ -9,75 +9,50 @@ export function Intro() {
           Understanding grief
         </p>
         <h2 className="font-serif text-[28px] leading-[36px] font-semibold tracking-[-0.01em] text-heading md:text-[36px] md:leading-[44px]">
-          Grief is part of being human. It deserves to be understood, and no one
+          Grief is part of being human. It deserves to be understood and no one
           should have to carry it alone.
         </h2>
         <div className="flex flex-col gap-6 text-[17px] leading-[30px]">
           <p>
-            Grief is not something to overcome, fix, or hide. It is an
-            experience that deserves to be acknowledged, witnessed, and
-            accompanied. Loss can change how we see ourselves, our
-            relationships, and the world around us. It can leave us feeling
-            fragmented, lost, and alone. The pain is real, and it cannot always
-            be taken away.
+            Grief is not something to overcome, fix or hide. It is an experience
+            that deserves to be acknowledged, witnessed and accompanied.
           </p>
           <p>
-            But we can learn to understand our grief, recognize some of the
-            additional suffering we carry, and discover ways to live
-            meaningfully alongside our losses.
+            There is no right way to grieve, no timetable to follow, and no
+            point at which you should feel you must be over it. Every person’s
+            experience is different. Grief hurts because the person or
+            something you have lost mattered. It can change how we see
+            ourselves, our relationships, and the world around us, leaving us
+            feeling fragmented, lost, or alone.
           </p>
           <p>
-            At Holos, I believe you do not have to leave your grief behind to
-            move forward. You can honor what you have lost while remaining
-            connected to what matters and continuing to experience love,
-            connection, joy, and purpose.
+            Alongside the pain of loss, many of us carry other layers: the
+            endless what-ifs, guilt, regret, unanswered questions, fear of
+            forgetting, and the pressure to be strong or return to who we were
+            before. Sometimes these layers weigh as heavily as the loss itself.
+          </p>
+          <p>But grief does not have to become the only story of our lives.</p>
+          <p>
+            At Holos, I believe we can learn to understand our grief, recognize
+            some of the additional suffering we carry, and discover ways to
+            live meaningfully alongside our losses.
+          </p>
+          <p className="font-bold text-heading">
+            We are always whole, even in grief.
+          </p>
+          <p>
+            Grief can make us feel as though we have been broken into pieces,
+            yet we do not have to leave our grief behind to rediscover ourselves.
+          </p>
+          <p>
+            We can honor what we have lost while remaining connected to what
+            matters, making room for love, connection, joy, and purpose.
+          </p>
+          <p>
+            We can grieve and live. We can move forward not by forgetting, but
+            by learning to carry our grief differently.
           </p>
         </div>
-      </div>
-    </section>
-  );
-}
-
-export function Philosophy() {
-  return (
-    <section className="bg-ink px-6 py-24 md:px-12 lg:py-[120px] xl:px-24">
-      <div className="mx-auto flex max-w-[1248px] flex-col gap-8 lg:flex-row lg:items-start lg:justify-between lg:gap-24">
-        <h2 className="max-w-[560px] font-serif text-[44px] leading-[50px] font-light tracking-[-0.01em] text-cream md:text-[56px] md:leading-[62px] lg:shrink-0">
-          We are always whole, even in grief.
-        </h2>
-        <p className="max-w-[560px] text-[17px] leading-[30px] text-on-dark lg:pt-2">
-          Grief can make you feel as if you’ve been broken into pieces. I
-          believe that something whole remains, even when you can’t see it yet.
-          Holos comes from the Greek word for whole, and that idea sits
-          underneath everything I do.
-        </p>
-      </div>
-    </section>
-  );
-}
-
-export function UnderstandingGrief() {
-  return (
-    <section className="px-6 pt-24 pb-12 md:px-12 lg:pt-[140px] lg:pb-[60px]">
-      <div className="mx-auto flex max-w-[768px] flex-col gap-6 text-[17px] leading-[30px]">
-        <h2 className="font-serif text-[34px] leading-[42px] text-heading md:text-[44px] md:leading-[54px]">
-          There is no right way to grieve.
-        </h2>
-        <p>
-          There’s no timetable, and no point at which you should be over it.
-          Grief hurts because the person or thing you lost mattered.
-        </p>
-        <p>
-          Alongside the pain of loss, many of us carry other layers: the endless
-          what-ifs, guilt, regret, unanswered questions, fear of forgetting, and
-          pressure to be strong or to return to who we were before.
-        </p>
-        <p>
-          Part of my work is helping you notice these layers. Sometimes they
-          weigh as much as the loss itself, and naming them can make them
-          lighter. I’ll make room for whatever you feel, so grief doesn’t become
-          the only story of your life.
-        </p>
       </div>
     </section>
   );
