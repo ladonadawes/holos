@@ -97,8 +97,8 @@ export function Hero() {
               here.
             </p>
             <p>
-              I believe we can grieve and live. We can honor what we’ve lost
-              while making room for what is still possible. We can find our way
+              I believe we can grieve and live fully. We can honor what we’ve
+              lost while making room for what is still possible. We can find our way
               forward, not by forgetting, but by learning to carry our grief
               differently.
             </p>
