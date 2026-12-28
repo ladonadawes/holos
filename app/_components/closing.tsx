@@ -40,7 +40,7 @@ export function Approach() {
               My role isn’t to tell you how to find your way; it’s to walk
               alongside you as you discover your own.
             </p>
-            <p className="mt-2 text-[22px] leading-8 font-extrabold text-white">
+            <p className="mt-2 text-[20px] leading-7 font-extrabold text-white">
               <span className="font-black text-white drop-shadow-[0_0_8px_rgba(255,255,255,0.55)]">
                 We
               </span>{" "}
