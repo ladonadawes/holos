@@ -28,7 +28,7 @@ export function Approach() {
               grief is different. Your journey is uniquely your own. I meet you
               where you are with compassion, curiosity, and respect. Together
               we will explore what
-              matters to you, gently uncover possibilities. And when you’re
+              matters to you, gently uncover possibilities, and when you’re
               ready, begin to develop a vision for what moving forward might
               look like.
             </p>
