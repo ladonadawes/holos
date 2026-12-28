@@ -5,7 +5,6 @@ import { Services } from "./_components/services";
 import { SiteFooter } from "./_components/site-footer";
 import { StructuredData } from "./_components/structured-data";
 import {
-  Founder,
   Intro,
   Philosophy,
   UnderstandingGrief,
@@ -18,7 +17,6 @@ export default function Home() {
       <Hero />
       <main>
         <Intro />
-        <Founder />
         <Services />
         <Philosophy />
         <UnderstandingGrief />

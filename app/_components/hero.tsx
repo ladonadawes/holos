@@ -116,11 +116,8 @@ export function Hero() {
               a privilege to walk alongside others as they find their own way
               forward.
             </p>
-            <p className="font-bold text-white">
+            <p className="mt-2 text-[22px] leading-8 font-extrabold text-white">
               We do not heal in silence.
-            </p>
-            <p className="font-bold text-white">
-              We can grieve while living fully.
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-7 pt-2">

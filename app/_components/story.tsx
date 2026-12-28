@@ -1,6 +1,9 @@
 export function Intro() {
   return (
-    <section className="px-6 pt-24 pb-24 md:px-12 lg:pt-[150px] lg:pb-[140px]">
+    <section
+      id="about"
+      className="scroll-mt-8 px-6 pt-24 pb-24 md:px-12 lg:pt-[150px] lg:pb-[140px]"
+    >
       <div className="mx-auto flex max-w-[768px] flex-col gap-9">
         <h2 className="font-serif text-[34px] leading-[42px] tracking-[-0.01em] text-heading md:text-[44px] md:leading-[54px]">
           Grief is part of being human. It deserves to be understood, and no one
@@ -26,44 +29,6 @@ export function Intro() {
             connected to what matters and continuing to experience love,
             connection, joy, and purpose.
           </p>
-        </div>
-      </div>
-    </section>
-  );
-}
-
-export function Founder() {
-  return (
-    <section id="about" className="scroll-mt-8 px-6 pb-24 md:px-12 lg:pb-40 xl:px-24">
-      <div className="mx-auto flex max-w-[1248px] flex-col gap-12 lg:flex-row lg:items-center lg:gap-16 xl:gap-28">
-        <div
-          aria-hidden="true"
-          className="aspect-[13/16] w-full max-w-[520px] shrink-0 rounded-[20px] bg-linear-160 from-portrait-from to-portrait-to lg:w-[440px] xl:w-[520px]"
-        />
-        <div className="flex flex-col gap-[26px]">
-          <h2 className="font-serif text-[40px] leading-[46px] text-heading md:text-[52px] md:leading-[58px]">
-            Why I do this work
-          </h2>
-          <p className="text-[17px] leading-[30px]">
-            I’ve been through several losses, a difficult childhood and years of
-            grief that didn’t seem to ease. For a long time I carried it without
-            really understanding it, and I know how isolating that can be.
-          </p>
-          <p className="text-[17px] leading-[30px]">
-            Things began to shift when I learned more about grief and when
-            someone finally listened to me without trying to fix anything. I
-            started Holos to offer other people that same kind of space. I’m
-            also living with anticipatory grief right now, so this work is still
-            personal for me.
-          </p>
-          <div className="flex flex-col gap-1 pt-3">
-            <span className="font-serif text-[30px] leading-9 text-heading italic">
-              Ladona Dawes
-            </span>
-            <span className="text-sm leading-[18px] text-muted">
-              Certified Grief Coach and Grief Educator, End-of-life Doula
-            </span>
-          </div>
         </div>
       </div>
     </section>
