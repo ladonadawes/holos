@@ -50,7 +50,7 @@ function SiteHeader() {
 
 export function Hero() {
   return (
-    <section className="overflow-clip bg-ink px-6 pt-9 pb-24 md:px-12 lg:pb-[140px] xl:px-24">
+    <section className="overflow-clip bg-ink px-6 pt-9 pb-6 md:px-12 xl:px-24">
       <div className="relative mx-auto max-w-[1248px]">
         <SiteHeader />
         <div
@@ -126,6 +126,10 @@ export function Hero() {
               My training
             </UnderlineLink>
           </div>
+          <div
+            aria-hidden="true"
+            className="mt-6 aspect-[5/6] w-60 rounded-[27px] bg-cream ring-1 ring-bronze/40 md:w-72"
+          />
         </div>
         <HolosMark
           gradientId="holos-mark-hero"

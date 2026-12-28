@@ -2,13 +2,13 @@ export function Intro() {
   return (
     <section
       id="about"
-      className="scroll-mt-8 px-6 pt-24 pb-24 md:px-12 lg:pt-[150px] lg:pb-[140px]"
+      className="scroll-mt-8 px-6 pt-0 pb-24 md:px-12 lg:pb-[140px]"
     >
       <div className="mx-auto flex max-w-[768px] flex-col gap-9">
         <p className="-mb-6 font-serif text-[36px] leading-[44px] font-semibold text-heading md:text-[44px] md:leading-[52px]">
           Understanding grief
         </p>
-        <h2 className="font-serif text-[28px] leading-[36px] font-semibold tracking-[-0.01em] text-heading md:text-[36px] md:leading-[44px]">
+        <h2 className="font-serif text-[26px] leading-[34px] font-semibold tracking-[-0.01em] text-heading md:text-[34px] md:leading-[42px]">
           Grief is part of being human. It deserves to be understood and no one
           should have to carry it alone.
         </h2>
