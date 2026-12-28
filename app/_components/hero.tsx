@@ -61,7 +61,7 @@ export function Hero() {
           <p className="-mb-5 font-serif text-[36px] leading-[44px] font-semibold text-cream md:text-[44px] md:leading-[52px]">
             The Holos Philosophy
           </p>
-          <h1 className="max-w-[640px] font-serif text-[42px] leading-[48px] font-light tracking-[-0.015em] text-cream md:text-[62px] md:leading-[68px]">
+          <h1 className="max-w-[640px] font-serif text-[36px] leading-[42px] font-light tracking-[-0.015em] text-cream md:text-[52px] md:leading-[58px]">
             You can grieve while living fully.
           </h1>
           <div className="flex max-w-[720px] flex-col gap-5 text-[17px] leading-[30px] text-on-dark md:text-lg md:leading-[31px]">

@@ -20,14 +20,14 @@ export function Intro() {
           <p>
             There is no right way to grieve, no timetable to follow, and no
             point at which you should feel you must be over it. Every person’s
-            experience is different. Grief hurts because the person or
+            experience is different. Grief is painful because the person or
             something you have lost mattered. It can change how we see
             ourselves, our relationships, and the world around us, leaving us
             feeling fragmented, lost, or alone.
           </p>
           <p>
             Alongside the pain of loss, many of us carry other layers: the
-            endless what-ifs, guilt, regret, unanswered questions, fear of
+            endless what-ifs, guilt, regret, shame, unanswered questions, fear of
             forgetting, and the pressure to be strong or return to who we were
             before. Sometimes these layers weigh as heavily as the loss itself.
           </p>
