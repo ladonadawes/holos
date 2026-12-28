@@ -13,30 +13,39 @@ export function Approach() {
             accompanying rather than directing.
           </p>
           <p className="max-w-[640px] text-[17px] leading-[30px]">
-            I believe grief deserves space. A space for honest conversations,
+            I believe grief deserves space: room for honest conversations,
             meaningful reflection, and the freedom to express what you’re
             experiencing without judgment or expectation.
           </p>
-          <h3 className="max-w-[640px] font-serif text-[34px] leading-[42px] font-medium text-heading italic md:text-[40px] md:leading-[48px]">
+          <h3 className="max-w-[640px] font-serif text-[30px] leading-[36px] font-medium text-heading italic md:text-[35px] md:leading-[42px]">
             You won’t be rushed or told how you should grieve.
           </h3>
           <div className="flex max-w-[640px] flex-col gap-5 text-[17px] leading-[30px]">
             <p>
               There is no right or wrong way to grieve and no timeline you need
               to follow. You can come as you are, speak openly, sit in silence,
-              ask questions, or simply be heard. Every person’s experience of
-              grief is different. Your journey is uniquely your own. I meet you
-              where you are with compassion, curiosity, and respect. Together
-              we will explore what
-              matters to you, gently uncover possibilities, and when you’re
-              ready, begin to develop a vision for what moving forward might
-              look like.
+              ask questions, or simply be heard.
+            </p>
+            <p className="max-w-[640px] font-serif text-[30px] leading-[36px] font-medium text-heading italic md:text-[35px] md:leading-[42px]">
+              Every person’s experience of grief is different, and your journey
+              is uniquely your own.
             </p>
             <p>
-              My role isn’t to tell you how to find your way. It’s to walk
+              I meet you where you are with compassion, curiosity, and respect.
+              Together we will explore what matters to you, gently uncover
+              possibilities, and when you’re ready, begin to shape a vision for
+              what moving forward might look like.
+            </p>
+            <p>
+              My role isn’t to tell you how to find your way; it’s to walk
               alongside you as you discover your own.
             </p>
-            <p className="font-semibold text-white">We do not heal in silence.</p>
+            <p className="mt-2 text-[22px] leading-8 font-extrabold text-white">
+              <span className="font-black text-white drop-shadow-[0_0_8px_rgba(255,255,255,0.55)]">
+                We
+              </span>{" "}
+              do not heal in silence.
+            </p>
           </div>
         </div>
       </div>
@@ -69,7 +78,7 @@ export function ClosingInvitation() {
             <p>
               You can book a first conversation or email me directly. I
               personally read every message and usually respond within two
-              working days. You are welcome here.
+              working days. <strong>You are welcome here.</strong>
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-7 pt-2">

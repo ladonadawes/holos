@@ -58,49 +58,69 @@ export function Hero() {
           tabIndex={-1}
           className="relative z-10 flex max-w-[760px] scroll-mt-8 flex-col gap-8 pt-20 outline-none lg:pt-[130px]"
         >
-          <h1 className="max-w-[640px] font-serif text-[52px] leading-[56px] font-light tracking-[-0.015em] text-cream md:text-[76px] md:leading-[80px]">
+          <p className="-mb-5 text-[20px] leading-7 font-extrabold text-cream">
+            The Holos Philosophy
+          </p>
+          <h1 className="max-w-[640px] font-serif text-[42px] leading-[48px] font-light tracking-[-0.015em] text-cream md:text-[62px] md:leading-[68px]">
             You can grieve while living fully.
           </h1>
           <div className="flex max-w-[720px] flex-col gap-5 text-[17px] leading-[30px] text-on-dark md:text-lg md:leading-[31px]">
             <p>
               One of the most profound teachings I encountered while navigating
               my own grief and studying grief was an idea shared by Nancy Levin:
-              We are always whole, like the moon. At the time, I didn’t feel
-              whole. I felt shattered by loss, as though pieces of me had been
-              taken away. The idea that I was still whole even in the midst of
-              my grief was difficult to comprehend. And yet, something about
-              those words stayed with me. They gave me hope. They offered me a
-              light to walk towards, a different way of seeing myself and what
-              it might mean to live with loss.
+              {" "}
+              <strong className="text-[1.12em] font-extrabold text-white">
+                We are always whole, like the moon.
+              </strong>{" "}
+              At the time, I didn’t feel whole. I felt shattered by loss, as
+              though pieces of me had been taken away. The idea that I was
+              still whole even in the midst of my grief was difficult to
+              comprehend. And yet, something about
+              those words stayed with me. They gave me hope, a light to walk
+              towards, and a different way of seeing myself and
+              what it might mean to live with loss.
             </p>
             <p>
-              I began to understand that perhaps grief doesn’t take away our
-              wholeness. Perhaps we can experience profound loss, carry the
-              love and the longing that come with it, and still find our way
-              towards a life that feels meaningful and full. It was from this
-              realization that Holos was conceived. Holos represents wholeness.
-              It is rooted in the belief that we are always whole, even when
+              Through my own experiences of loss and years of learning about
+              grief, I began to understand that perhaps grief doesn’t take
+              away our wholeness. We can experience profound loss, carry the
+              love and longing that come with it, and still find our way
+              towards a life that feels meaningful and fulfilling.
+            </p>
+            <p>It was from this realization that Holos was conceived.</p>
+            <p>Holos represents wholeness.</p>
+            <p>
+              It is rooted in the belief that we’re always whole, even when
               grief leaves us feeling anything but. We don’t have to leave our
-              grief behind to rediscover ourselves. And we don’t have to put our
+              grief behind to rediscover ourselves, and we don’t have to put our
               lives on hold because someone or something we love is no longer
               here.
             </p>
             <p>
               I believe we can grieve and live. We can honor what we’ve lost
-              while making room for what is still possible. And we can find our
-              way forward not by forgetting, but by learning to carry our grief
+              while making room for what is still possible. We can find our way
+              forward, not by forgetting, but by learning to carry our grief
               differently.
             </p>
             <p>
+              Through conversation, reflection, and purposeful action, I walk
+              alongside people as they reconnect with what matters to them,
+              develop a vision for moving forward, and begin to see possibilities
+              they may not have imagined.
+            </p>
+            <p>
               I’m Ladona Dawes, a certified grief coach and educator. Having
-              lived with loss for most of my life, I understand how isolating
+              lived with loss for much of my life, I understand how isolating
               grief can feel. My work is grounded in compassion, connection,
-              and the belief that we don’t have to navigate it alone. Through
-              conversation, reflection, and purposeful action, I walk alongside
-              people as they discover their own vision for moving forward,
-              reconnect with what matters to them, and begin to rediscover
-              their wholeness. We do not have to heal in silence. We can grieve
-              while living fully.
+              and the belief that we don’t have to navigate grief alone. It is
+              a privilege to walk alongside others as they find their own way
+              forward.
+            </p>
+            <p className="font-bold text-white">
+              We do not heal in silence.
+            </p>
+            <p className="font-bold text-white">
+              We can grieve while living fully.
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-7 pt-2">
