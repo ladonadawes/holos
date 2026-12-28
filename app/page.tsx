@@ -19,10 +19,10 @@ export default function Home() {
         <Intro />
         <Services />
         <Philosophy />
+        <Approach />
         <UnderstandingGrief />
         <WhoISupport />
         <Credentials />
-        <Approach />
         <ClosingInvitation />
       </main>
       <SiteFooter />
