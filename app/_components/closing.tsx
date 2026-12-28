@@ -41,11 +41,23 @@ export function ClosingInvitation() {
           <h2 className="font-serif text-[48px] leading-[54px] font-light tracking-[-0.015em] text-cream md:text-[64px] md:leading-[70px]">
             You don’t have to do this alone.
           </h2>
-          <p className="text-[17px] leading-[30px] text-on-dark">
-            If you’d like to talk, you can book a time or email me directly. I
-            read every message myself and usually reply within [two working
-            days].
-          </p>
+          <div className="flex max-w-[760px] flex-col gap-5 text-[17px] leading-[30px] text-on-dark">
+            <p>
+              If something you’ve read here resonates with you, I’d like to
+              invite you to reach out.
+            </p>
+            <p>
+              We can begin with a conversation, get to know one another, and
+              explore what support might look like for you. There’s no pressure
+              and no expectation, just a place to start. I’d love to hear from
+              you.
+            </p>
+            <p>
+              You can book a first conversation or email me directly. I
+              personally read every message and usually respond within two
+              working days. You are welcome here.
+            </p>
+          </div>
           <div className="flex flex-wrap items-center gap-7 pt-2">
             <BookFirstConversationButton />
             <UnderlineLink href={`mailto:${CONTACT_EMAIL}`} className="text-cream">
