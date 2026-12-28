@@ -5,7 +5,7 @@ export function Approach() {
     <section className="px-6 py-24 md:px-12 lg:py-[130px] xl:px-24">
       <div className="mx-auto max-w-[1248px] xl:pl-60">
         <div className="flex max-w-[760px] flex-col gap-7">
-          <h2 className="font-serif text-[44px] leading-[50px] font-semibold tracking-[-0.01em] text-heading md:text-[56px] md:leading-[62px]">
+          <h2 className="font-serif text-[36px] leading-[44px] font-semibold tracking-[-0.01em] text-heading md:text-[44px] md:leading-[52px]">
             My approach
           </h2>
           <p className="max-w-[640px] text-[18px] leading-7 font-semibold text-heading">

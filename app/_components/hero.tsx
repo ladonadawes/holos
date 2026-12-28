@@ -58,7 +58,7 @@ export function Hero() {
           tabIndex={-1}
           className="relative z-10 flex max-w-[760px] scroll-mt-8 flex-col gap-8 pt-20 outline-none lg:pt-[130px]"
         >
-          <p className="-mb-5 text-[20px] leading-7 font-extrabold text-cream">
+          <p className="-mb-5 font-serif text-[36px] leading-[44px] font-semibold text-cream md:text-[44px] md:leading-[52px]">
             The Holos Philosophy
           </p>
           <h1 className="max-w-[640px] font-serif text-[42px] leading-[48px] font-light tracking-[-0.015em] text-cream md:text-[62px] md:leading-[68px]">

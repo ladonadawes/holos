@@ -5,7 +5,10 @@ export function Intro() {
       className="scroll-mt-8 px-6 pt-24 pb-24 md:px-12 lg:pt-[150px] lg:pb-[140px]"
     >
       <div className="mx-auto flex max-w-[768px] flex-col gap-9">
-        <h2 className="font-serif text-[34px] leading-[42px] tracking-[-0.01em] text-heading md:text-[44px] md:leading-[54px]">
+        <p className="-mb-6 font-serif text-[36px] leading-[44px] font-semibold text-heading md:text-[44px] md:leading-[52px]">
+          Understanding grief
+        </p>
+        <h2 className="font-serif text-[28px] leading-[36px] font-semibold tracking-[-0.01em] text-heading md:text-[36px] md:leading-[44px]">
           Grief is part of being human. It deserves to be understood, and no one
           should have to carry it alone.
         </h2>
@@ -94,7 +97,7 @@ export function WhoISupport() {
     <section className="px-6 pt-12 pb-24 md:px-12 lg:pt-20 lg:pb-40 xl:px-24">
       <div className="mx-auto flex max-w-[1248px] flex-col gap-10 lg:flex-row lg:gap-16 xl:gap-[120px]">
         <div className="flex flex-col gap-5 lg:w-[480px] lg:shrink-0 xl:w-[560px]">
-          <h3 className="font-serif text-[34px] leading-10 font-medium text-heading">
+          <h3 className="font-serif text-[36px] leading-[44px] font-semibold text-heading md:text-[44px] md:leading-[52px]">
             Who I support
           </h3>
           <p className="max-w-[460px] text-base leading-7 text-muted">

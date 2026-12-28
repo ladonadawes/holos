@@ -39,7 +39,7 @@ export function Credentials() {
     >
       <div className="mx-auto flex max-w-[1248px] flex-col gap-12 lg:gap-14">
         <div className="flex flex-col gap-5">
-          <h2 className="font-serif text-[40px] leading-[46px] text-heading md:text-[52px] md:leading-[58px]">
+          <h2 className="font-serif text-[36px] leading-[44px] font-semibold text-heading md:text-[44px] md:leading-[52px]">
             Training and credentials
           </h2>
           <p className="text-[17px] leading-[30px]">
