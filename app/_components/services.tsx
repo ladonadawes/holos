@@ -2,7 +2,7 @@
 
 import Image, { type StaticImageData } from "next/image";
 import { useId, useState } from "react";
-import companionshipImage from "../../public/images/services/companionship.jpg";
+import endOfLifeSupportImage from "../../public/images/services/end-of-life-doula-support.png";
 import coachingImage from "../../public/images/services/grief-coaching.jpg";
 import educationImage from "../../public/images/services/grief-education.jpg";
 import workshopsImage from "../../public/images/services/workshops-group-programs.jpg";
@@ -31,8 +31,9 @@ const SERVICES: Service[] = [
   },
   {
     title: "End-of-life doula support",
-    image: companionshipImage,
-    imageAlt: "Two people sitting together on a park bench among autumn trees",
+    image: endOfLifeSupportImage,
+    imageAlt:
+      "A woman with long dark hair listens to an older woman with short gray hair on a park bench among autumn trees",
     description:
       "Compassionate, non-medical support for individuals and families navigating the end of life, including presence, preparation, education, and support for loved ones.",
   },
