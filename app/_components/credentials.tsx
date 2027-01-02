@@ -42,12 +42,13 @@ export function Credentials() {
           <h2 className="font-serif text-[36px] leading-[44px] font-semibold text-heading md:text-[44px] md:leading-[52px]">
             Training and credentials
           </h2>
-          <p className="text-[17px] leading-[30px]">
-            My training spans grief education, coaching and end-of-life care.
-            <br className="hidden lg:block" />
-            Each credential can be confirmed with the organization that issued
-            it.
-          </p>
+          <div className="flex flex-col gap-3 text-[17px] leading-[30px]">
+            <p>My training spans grief education, coaching and end-of-life care.</p>
+            <p>
+              Each credential can be confirmed with the organization that
+              issued it.
+            </p>
+          </div>
         </div>
         <div className="border-t border-bronze">
           {CREDENTIAL_GROUPS.map((group) => (
@@ -61,7 +62,7 @@ export function Credentials() {
               <dl className="flex w-full flex-col gap-5 md:gap-[22px]">
                 {group.entries.map((entry) => (
                   <div
-                    key={entry.name}
+                    key={`${entry.name}-${entry.issuer}`}
                     className="flex flex-col gap-1 md:flex-row md:items-baseline md:justify-between md:gap-6"
                   >
                     <dt className="text-base leading-7 font-medium text-heading">

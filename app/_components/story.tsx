@@ -2,7 +2,7 @@ export function Intro() {
   return (
     <section
       id="about"
-      className="scroll-mt-8 px-6 pt-0 pb-24 md:px-12 lg:pb-[140px]"
+      className="scroll-mt-8 px-6 pt-0 pb-8 md:px-12 lg:pb-12"
     >
       <div className="mx-auto flex max-w-[768px] flex-col gap-9">
         <p className="-mb-6 font-serif text-[36px] leading-[44px] font-semibold text-heading md:text-[44px] md:leading-[52px]">
@@ -49,7 +49,7 @@ export function Intro() {
             matters, making room for love, connection, joy, and purpose.
           </p>
           <p>
-            We can grieve and live. We can move forward not by forgetting, but
+            We can grieve and live fully. We can move forward not by forgetting, but
             by learning to carry our grief differently.
           </p>
         </div>
@@ -69,7 +69,7 @@ const SUPPORT_AREAS = [
 
 export function WhoISupport() {
   return (
-    <section className="px-6 pt-12 pb-24 md:px-12 lg:pt-20 lg:pb-40 xl:px-24">
+    <section className="px-6 pt-8 pb-24 md:px-12 lg:pt-12 lg:pb-40 xl:px-24">
       <div className="mx-auto flex max-w-[1248px] flex-col gap-10 lg:flex-row lg:gap-16 xl:gap-[120px]">
         <div className="flex flex-col gap-5 lg:w-[480px] lg:shrink-0 xl:w-[560px]">
           <h3 className="font-serif text-[36px] leading-[44px] font-semibold text-heading md:text-[44px] md:leading-[52px]">
