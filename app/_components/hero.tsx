@@ -126,10 +126,6 @@ export function Hero() {
               My training
             </UnderlineLink>
           </div>
-          <div
-            aria-hidden="true"
-            className="mt-6 aspect-[5/6] w-60 rounded-[27px] bg-cream ring-1 ring-bronze/40 md:w-72"
-          />
         </div>
         <HolosMark
           gradientId="holos-mark-hero"
